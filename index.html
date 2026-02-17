@@ -184,17 +184,49 @@
 
                 <div class="flex-shrink-0 flex items-center gap-3">
 
-                    <div class="relative w-10 h-10 flex items-center justify-center">
+                    <!-- Animated Logo Icon -->
+                    <div class="relative w-10 h-10 flex items-center justify-center flex-shrink-0" style="animation: fadeUp 1s cubic-bezier(.22,1,.36,1) both;">
 
-                        <div class="absolute inset-0 bg-indigo-500 blur-lg opacity-40"></div>
+                        <!-- Background Glow -->
+                        <div class="absolute inset-0 border-radius-circle bg-gradient-to-br from-purple-600/20 to-blue-600/10 rounded-full" style="animation: pulse 3s ease-in-out infinite;"></div>
 
-                        <div class="relative bg-slate-900 border border-white/10 w-full h-full rounded-xl flex items-center justify-center font-bold text-white text-lg brand-font">I</div>
+                        <!-- Rotating Ring -->
+                        <svg class="absolute inset-0 w-full h-full" style="animation: spin 18s linear infinite;" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="16" fill="none" stroke="rgba(123,97,255,0.35)" stroke-width="1"/>
+                            <circle cx="20" cy="4" r="2" fill="#38B9FF" filter="drop-shadow(0 0 4px #38B9FF)"/>
+                        </svg>
+
+                        <!-- Core Gradient Orb -->
+                        <div class="absolute w-5 h-5 rounded-full bg-gradient-to-br from-purple-500 to-blue-500" style="box-shadow: 0 0 16px rgba(123,97,255,0.6), 0 0 4px rgba(56,185,255,0.4);"></div>
+
+                        <!-- Center Dot -->
+                        <div class="absolute w-2 h-2 rounded-full bg-white" style="box-shadow: 0 0 8px rgba(255,255,255,0.9); animation: blink 2.8s ease-in-out infinite;"></div>
 
                     </div>
 
-                    <span class="font-bold text-2xl brand-font tracking-tight text-white">It Is You</span>
+                    <!-- Wordmark - Inline Compact -->
+                    <span class="hidden sm:inline font-bold text-base brand-font bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent" style="letter-spacing: 0.2px;">It·is·YOU</span>
 
                 </div>
+
+                <!-- Keyframe Animations for Logo -->
+                <style>
+                    @keyframes pulse {
+                        0%, 100% { transform: scale(1); opacity: 0.8; }
+                        50% { transform: scale(1.1); opacity: 1; }
+                    }
+                    @keyframes spin {
+                        to { transform: rotate(360deg); }
+                    }
+                    @keyframes blink {
+                        0%, 90%, 100% { opacity: 1; transform: scale(1); }
+                        95% { opacity: 0.3; transform: scale(0.5); }
+                    }
+                    @keyframes fadeUp {
+                        from { opacity: 0; transform: translateY(8px); }
+                        to { opacity: 1; transform: translateY(0); }
+                    }
+                </style>
 
                 <div class="hidden md:flex space-x-10 text-sm font-medium text-slate-400">
 
@@ -270,7 +302,7 @@
                     <!-- Subtitle -->
                     <p class="text-base md:text-lg text-slate-300 mb-10 max-w-xl leading-relaxed">
 
-                        Jedyna aplikacja, która łączy naukowe profilowanie psychologiczne z grywalizacją. Odbierz swóją cyfrową karte postaci, odkryj ukryte talenty i znajdź kompatybilność w karierze i relacjach.
+                        Jedyna aplikacja, która łączy naukowe profilowanie psychologiczne z grywalizacją. Odbierz swóją cyfrową kartę postaci, odkryj ukryte talenty i znajdź kompatybilność w karierze i relacjach.
 
                     </p>
 
